@@ -4,7 +4,7 @@ The fast way:
 
     Download yourself the Android translation app, Stringlate, onto you Android device:
 
-    * https://f-droid.org/packages/io.github.lonamiwebs.stringlate/
+       * https://f-droid.org/packages/io.github.lonamiwebs.stringlate/
 
     Open Stringlate -
 
