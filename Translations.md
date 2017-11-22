@@ -12,7 +12,7 @@ The fast way:
 
     "Add Project" ovginkel/NKS and open it once it is synchronised.
 
-    Trough the menu select "Add new locale"
+    Through the menu select "Add new locale"
     Translate all the UI strings (there are only about 60 of them).
     "Export" > "Github" > "Create GitHub pull request" > "Commit Changes"
 
